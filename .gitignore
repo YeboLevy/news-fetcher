@@ -1,0 +1,23 @@
+# CRITICAL: Never commit sensitive files!
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output files (optional - you may want to track these)
+news_articles.json

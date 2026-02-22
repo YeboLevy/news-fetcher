@@ -1,0 +1,3 @@
+# Dependencies for News Fetcher
+requests==2.31.0        # For making HTTP requests to NewsAPI
+python-dotenv==1.0.0    # For loading environment variables from .env file
